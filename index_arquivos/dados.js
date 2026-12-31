@@ -90,14 +90,21 @@ const VIDEOS = [
 
   { titulo: "CARAVANA PLAY", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjv68xjWCnNLU5yVel0CHnB6HkBuACJ-69dY5VI_COJJQ9slZvWIDmvSAH-e4bVYSmPmnABoO1SIcg5kJGaC4D9kfM3ZXrVuEM_dN3-ifsBnYoeizsyLZwaaUsT9jOKHmjcT9BBta_p36veEuD1sJBGG4kK47N4_p4fiJ5Rp-wy4ewwo13pLU_yELfj9lk/s200/CARAVANA%20PLAY.webp", link: "https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8", categorias: ["tv", "filmes"] },
 
+  { titulo: "TV SONATA", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPPGZG5AZpYH5fdiW8zJLZ3A2tVyZfguzX4HwLnJEoD12vR4U-Zvz8UyhqkFzOG-RE58d980mLn9d1Al4zzDUwb4CAEpor6v3uAtUusWkvKynl3AiaWxBLPpgrPyQDEiy50DwU9vSduSlfTbzRPF_BJIsh_n-9_kPcmv70IBiRA-NVJPRFfH2cauZzZMg/s200/TV%20SONATA.webp", link: "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8", categorias: ["tv", "filmes"] },
 
-  { titulo: "NOME", capa: "https://.../imagem.jpg", link: "https://www.w3schools.com/html/mov_bbb.mp4", categorias: ["exemplos", "infantil"] },
-
-
-
+  { titulo: "NOME", capa: "IMAGEM", link: "https://www.w3schools.com/html/mov_bbb.mp4", categorias: ["exemplos", "infantil"] },
 
 
 
 
-  { titulo: "Urso (arquivo MP4)", link: "https://www.w3schools.com/html/movie.mp4", categorias: ["exemplos"] }
+
+
+
+
+
+
+
+
+
+  { titulo: "REDE BRASIL", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoJqjfminoRXVElIp3h-dhiL5UvBmG54iSv9aMmvPxrqjZ0iIkbnD8qOostLLWhc19LzyPvvC2xN9TFzjt7zMs_Yxclz1EW8Po8CucFTZQRGok1jV0gE2KFNDqm5cYQrQSMOoXj8w0B1X4t-3CgJyGmR32TOCDX7GXHujoCowhDmIWBVQUM04yZpk4GX0/s200/REDE%20BRASIL.webp", link: "https://redebrasil.nuvemplay.live/hls/stream.m3u8", categorias: ["tv", "filmes"] }
 ];
