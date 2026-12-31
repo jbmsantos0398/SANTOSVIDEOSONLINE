@@ -1,0 +1,100 @@
+// ============================================================
+//  CATEGORIAS E VÍDEOS  (é o único arquivo que você precisa editar)
+// ============================================================
+
+const VIDEOS_POR_PAGINA = 12;
+
+// "pasta" = nome da pasta dentro de index_arquivos (sem acentos e sem espaços)
+const CATEGORIAS = [
+  { pasta: "acao", nome: "Ação" },
+  { pasta: "adolescente", nome: "Adolescente" },
+  { pasta: "animacao", nome: "Animação" },
+  { pasta: "anime", nome: "Anime" },
+  { pasta: "artes-marciais", nome: "Artes Marciais" },
+  { pasta: "aventura", nome: "Aventura" },
+  { pasta: "biografia", nome: "Biografia" },
+  { pasta: "catastrofe", nome: "Catástrofe" },
+  { pasta: "classicos", nome: "Clássicos" },
+  { pasta: "clipes", nome: "Clipes" },
+  { pasta: "comedia", nome: "Comédia" },
+  { pasta: "comedia-romantica", nome: "Comédia Romântica" },
+  { pasta: "crime", nome: "Crime" },
+  { pasta: "culinaria", nome: "Culinária" },
+  { pasta: "curtas", nome: "Curtas" },
+  { pasta: "desenhos", nome: "Desenhos" },
+  { pasta: "documentario", nome: "Documentário" },
+  { pasta: "dorama", nome: "Dorama" },
+  { pasta: "drama", nome: "Drama" },
+  { pasta: "educativo", nome: "Educativo" },
+  { pasta: "epico", nome: "Épico" },
+  { pasta: "espionagem", nome: "Espionagem" },
+  { pasta: "esportes", nome: "Esportes" },
+  { pasta: "familia", nome: "Família" },
+  { pasta: "fantasia", nome: "Fantasia" },
+  { pasta: "faroeste", nome: "Faroeste" },
+  { pasta: "ficcao", nome: "Ficção" },
+  { pasta: "filmes", nome: "Filmes" },
+  { pasta: "guerra", nome: "Guerra" },
+  { pasta: "historia", nome: "História" },
+  { pasta: "infantil", nome: "Infantil" },
+  { pasta: "jogos", nome: "Jogos" },
+  { pasta: "misterio", nome: "Mistério" },
+  { pasta: "musica", nome: "Música" },
+  { pasta: "musical", nome: "Musical" },
+  { pasta: "nacional", nome: "Nacional" },
+  { pasta: "natal", nome: "Natal" },
+  { pasta: "natureza", nome: "Natureza" },
+  { pasta: "noticias", nome: "Notícias" },
+  { pasta: "novelas", nome: "Novelas" },
+  { pasta: "parodia", nome: "Paródia" },
+  { pasta: "podcasts", nome: "Podcasts" },
+  { pasta: "policial", nome: "Policial" },
+  { pasta: "politica", nome: "Política" },
+  { pasta: "reality-show", nome: "Reality Show" },
+  { pasta: "religioso", nome: "Religioso" },
+  { pasta: "romance", nome: "Romance" },
+  { pasta: "series", nome: "Séries" },
+  { pasta: "shows", nome: "Shows" },
+  { pasta: "sobrenatural", nome: "Sobrenatural" },
+  { pasta: "super-herois", nome: "Super-Heróis" },
+  { pasta: "suspense", nome: "Suspense" },
+  { pasta: "tecnologia", nome: "Tecnologia" },
+  { pasta: "terror", nome: "Terror" },
+  { pasta: "tutoriais", nome: "Tutoriais" },
+  { pasta: "viagem", nome: "Viagem" },
+  { pasta: "vlogs", nome: "Vlogs" },
+  { pasta: "exemplos", nome: "Exemplos MP4" },
+
+
+
+
+
+  { pasta: "adulto", nome: "Adulto (+18)" }
+];
+
+// Capa (opcional): acrescente  capa: "https://.../imagem.jpg"  na linha do vídeo
+// Um vídeo pode estar em várias categorias: categorias: ["animacao", "infantil"]
+// Links aceitos: YouTube, Google Drive, Vimeo ou arquivo .mp4 / .webm
+// Google Drive: https://drive.google.com/file/d/ID_DO_ARQUIVO/view
+//   (compartilhe como "Qualquer pessoa com o link")
+const VIDEOS = [
+  // Cole o link do filme entre as aspas de link
+
+
+
+
+
+  { titulo: "O Grito", link: "https://api.raindrop.io/v2/raindrop/1981007199/file?type=video/mp4", categorias: ["acao", "ficcao", "terror"] },
+  { titulo: "Big Buck Bunny", link: "https://www.youtube.com/watch?v=aqz-KE-bpKQ", categorias: ["animacao", "infantil"] },
+  { titulo: "Sintel", link: "https://www.youtube.com/watch?v=eRsGyueVLvQ", categorias: ["animacao", "ficcao"] },
+  { titulo: "Tears of Steel", link: "https://www.youtube.com/watch?v=R6MlUcmOul8", categorias: ["ficcao"] },
+  { titulo: "Elephants Dream", link: "https://www.youtube.com/watch?v=TLkA0RELQ1g", categorias: ["animacao", "ficcao"] },
+  { titulo: "Coelho (arquivo MP4)", link: "https://www.w3schools.com/html/mov_bbb.mp4", categorias: ["exemplos", "infantil"] },
+
+
+
+
+
+
+  { titulo: "Urso (arquivo MP4)", link: "https://www.w3schools.com/html/movie.mp4", categorias: ["exemplos"] }
+];
