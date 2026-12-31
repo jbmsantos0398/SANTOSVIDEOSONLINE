@@ -87,7 +87,7 @@ const VIDEOS = [
 
 
   { titulo: "ISTV", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgY6K89Rag4d21yIpnLwm7W4VpRPrTORboj-KLz5e_T2aYcwustg_TKS9j-PKG-vh1k4nPDD9Y1ZoTPjG7BnQ5ktv6Wth_yw28jCH9tDEHVD4uhgtddukdnMqxd9moSW8tG1Ca8R3JFlFqvcP1TFLxJ-5yc8S6PfIFP7J7yYHa0oITYnDXiHLCMBTOFXw/s200/ISTV.webp", link: "https://video10.logicahost.com.br/redeistv/redeistv/main_stream.m3u8", categorias: ["tv", "filmes"] },
-  { titulo: "Big Buck Bunny", link: "https://www.youtube.com/watch?v=aqz-KE-bpKQ", categorias: ["animacao", "infantil"] },
+  { titulo: "Filme", link: "https://api.raindrop.io/v2/raindrop/1981007199/file?type=video/mp4", categorias: ["Filme"] },
   { titulo: "Sintel", link: "https://www.youtube.com/watch?v=eRsGyueVLvQ", categorias: ["animacao", "ficcao"] },
   { titulo: "Tears of Steel", link: "https://www.youtube.com/watch?v=R6MlUcmOul8", categorias: ["ficcao"] },
   { titulo: "Elephants Dream", link: "https://www.youtube.com/watch?v=TLkA0RELQ1g", categorias: ["animacao", "ficcao"] },
