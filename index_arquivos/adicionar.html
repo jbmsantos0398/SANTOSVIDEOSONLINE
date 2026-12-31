@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Criar vídeo</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body data-raiz="../">
+  <main>
+    <h1>Criar vídeo</h1>
+    <form id="form">
+      <label>Título <input type="text" id="titulo" required></label>
+      <label>Link (YouTube, Google Drive, Vimeo ou MP4) <input type="text" id="link" required></label>
+      <label>Link da capa (opcional: imagem .jpg/.png ou do Google Drive) <input type="text" id="capa"></label>
+      <fieldset id="cats"><legend>Categorias (pode marcar várias)</legend></fieldset>
+      <p><button class="botao">Criar vídeo</button></p>
+    </form>
+    <p id="status"></p>
+    <ol id="adicionados"></ol>
+    <h1>Capas dos vídeos</h1>
+    <p>Cole um link de imagem em cada vídeo e depois salve no fim da página.</p>
+    <div id="capas"></div>
+    <h1>Salvar</h1>
+    <p>O que você cria já aparece neste navegador. Para gravar nos arquivos do site (e levar para outro computador ou hospedagem), salve aqui.</p>
+    <p><button class="botao" id="salvar">Salvar na pasta do site</button> (Chrome ou Edge: escolha a pasta <b>index_arquivos</b>)</p>
+    <p><button class="botao" id="baixar">Baixar os arquivos</button></p>
+    <p id="statusSalvar"></p>
+      </main>
+  <script src="dados.js"></script>
+  <script src="app.js"></script>
+  <script>
+    function atualizarMenu() {
+      document.querySelector("header")?.remove();
+      montarTopo().remove(); // sem busca nesta página
+      document.querySelectorAll("nav a").forEach(a => a.classList.toggle("ativo", a.textContent === "Criar vídeo"));
+    }
+    const $ = id => document.getElementById(id);
+    // mostra só o formulário do botão escolhido no menu
+    atualizarMenu();
+    const caixa = c => criar("label", {}, criar("input", { type: "checkbox", value: c.pasta }), " " + c.nome);
+    $("cats").append(...CATEGORIAS.map(caixa));
+    // página que vai dentro da pasta de cada categoria
+    const paginaCategoria = c => {
+      const nome = criar("i", { textContent: c.nome }).innerHTML;
+      return `<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${nome}</title>
+  <link rel="stylesheet" href="../../index_arquivos/estilo.css">
+</head>
+<body data-raiz="../../" data-categoria="${c.pasta}">
+  <script src="../../index_arquivos/dados.js"><\/script>
+  <script src="../../index_arquivos/app.js"><\/script>
+  <script>iniciarLista();<\/script>
+</body>
+</html>
+`;
+    };
+
+    let pendente = false;
+    // uma linha por vídeo, com a prévia e o link da capa
+    function linhaCapa(video) {
+      const previa = criar("img", { alt: "", width: 120 });
+      previa.onerror = () => previa.hidden = true;
+      previa.onload = () => previa.hidden = false;
+      const mostrar = () => {
+        const endereco = enderecoCapa(video.capa) || analisar(video.link).capa;
+        previa.hidden = !endereco;
+        if (endereco) previa.src = endereco;
+      };
+      const campo = criar("input", { type: "text", value: video.capa || "", placeholder: "Link da imagem" });
+      campo.oninput = () => {
+        const valor = campo.value.trim();
+        if (valor) video.capa = valor; else delete video.capa;
+        pendente = true;
+        $("statusSalvar").textContent = "Há capas não salvas.";
+        mostrar();
+      };
+      mostrar();
+      return criar("form", { onsubmit: e => e.preventDefault() }, criar("label", {}, video.titulo, campo), previa);
+    }
+    $("capas").append(...VIDEOS.map(linhaCapa));
+    $("form").onsubmit = e => {
+      e.preventDefault();
+      const categorias = [...document.querySelectorAll("#cats input:checked")].map(i => i.value);
+      if (!categorias.length) { $("status").textContent = "Marque pelo menos uma categoria."; return; }
+      const video = { titulo: $("titulo").value.trim(), link: $("link").value.trim(), categorias };
+      if ($("capa").value.trim()) video.capa = $("capa").value.trim();
+      VIDEOS.push(video);
+      $("capas").append(linhaCapa(video));
+      if (!guardar("videos", video)) pendente = true;
+      $("adicionados").append(criar("li", { textContent: video.titulo + " (" + categorias.map(nomeCategoria).join(", ") + ")" }));
+      $("status").textContent = "Vídeo criado! Ele já aparece no site.";
+      e.target.reset();
+    };
+
+    const textoDados = () => {
+      const lista = itens => "[\n" + itens.map(i => "  " + JSON.stringify(i)).join(",\n") + "\n]";
+      return "const VIDEOS_POR_PAGINA = " + VIDEOS_POR_PAGINA + ";\n\n" +
+        "const CATEGORIAS = " + lista(CATEGORIAS.map(({ pasta, nome }) => ({ pasta, nome }))) + ";\n\n" +
+        "const VIDEOS = " + lista(VIDEOS) + ";\n";
+    };
+
+    async function gravar(pasta, nome, texto) {
+      const arquivo = await (await pasta.getFileHandle(nome, { create: true })).createWritable();
+      await arquivo.write(texto);
+      await arquivo.close();
+    }
+
+    $("salvar").onclick = async () => {
+      const aviso = t => $("statusSalvar").textContent = t;
+      if (!window.showDirectoryPicker) { aviso("Este navegador não salva direto na pasta. Use \"Baixar os arquivos\"."); return; }
+      try {
+        const raiz = await showDirectoryPicker({ mode: "readwrite" });
+        try { await raiz.getFileHandle("app.js"); }
+        catch { aviso("Pasta errada. Escolha a pasta index_arquivos."); return; }
+        for (const c of CATEGORIAS.filter(c => c.local)) await gravar(await raiz.getDirectoryHandle(c.pasta, { create: true }), "index.html", paginaCategoria(c));
+        await gravar(raiz, "dados.js", textoDados());
+        CATEGORIAS.forEach(c => delete c.local);
+        LOCAL = { categorias: [], videos: [] };
+        try { localStorage.removeItem(CHAVE); } catch {}
+        atualizarMenu();
+        pendente = false;
+        aviso("Salvo! Abra o index.html para ver.");
+      } catch (e) {
+        if (e.name !== "AbortError") aviso("Não foi possível salvar: " + e.message);
+      }
+    };
+
+    const baixar = (nome, texto) => criar("a", { href: URL.createObjectURL(new Blob([texto])), download: nome }).click();
+    $("baixar").onclick = () => {
+      const novas = CATEGORIAS.filter(c => c.local);
+      baixar("dados.js", textoDados());
+      novas.forEach(c => baixar("index.html", paginaCategoria(c)));
+      pendente = false;
+      $("statusSalvar").textContent = "Substitua index_arquivos/dados.js pelo novo." +
+        novas.map((c, i) => " Crie a pasta index_arquivos/" + c.pasta + " e coloque nela o " + (i + 1) + "º index.html baixado.").join("");
+    };
+    window.onbeforeunload = e => { if (pendente) e.preventDefault(); };
+  </script>
+</body>
+</html>
