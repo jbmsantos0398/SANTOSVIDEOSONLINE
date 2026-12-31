@@ -74,7 +74,7 @@ const CATEGORIAS = [
   { pasta: "adulto", nome: "Adulto (+18)" }
 ];
 
-// Capa (opcional): acrescente  capa: "https://.../imagem.jpg"  na linha do vídeo
+// Capa (opcional): acrescente , capa: "https://.../imagem.jpg"  na linha do vídeo
 // Um vídeo pode estar em várias categorias: categorias: ["animacao", "infantil"]
 // Links aceitos: YouTube, Google Drive, Vimeo ou arquivo .mp4 / .webm
 // Google Drive: https://drive.google.com/file/d/ID_DO_ARQUIVO/view
@@ -90,7 +90,7 @@ const VIDEOS = [
 
   { titulo: "Filme", link: "https://api.raindrop.io/v2/raindrop/1981007199/file?type=video/mp4", categorias: ["Filme"] },
 
-  { titulo: "CARAVANA PLAY", link: "https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8", categorias: ["Tv", "Filmes"] },
+  { titulo: "CARAVANA PLAY", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjv68xjWCnNLU5yVel0CHnB6HkBuACJ-69dY5VI_COJJQ9slZvWIDmvSAH-e4bVYSmPmnABoO1SIcg5kJGaC4D9kfM3ZXrVuEM_dN3-ifsBnYoeizsyLZwaaUsT9jOKHmjcT9BBta_p36veEuD1sJBGG4kK47N4_p4fiJ5Rp-wy4ewwo13pLU_yELfj9lk/s200/CARAVANA%20PLAY.webp", link: "https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8", categorias: ["Tv", "Filmes"] },
 
   { titulo: "Tears of Steel", link: "https://www.youtube.com/watch?v=R6MlUcmOul8", categorias: ["ficcao"] },
 
