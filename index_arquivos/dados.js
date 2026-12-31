@@ -2,7 +2,7 @@
 //  CATEGORIAS E VÍDEOS  (é o único arquivo que você precisa editar)
 // ============================================================
 
-const VIDEOS_POR_PAGINA = 4;
+const VIDEOS_POR_PAGINA = 12;
 
 // "pasta" = nome da pasta dentro de index_arquivos (sem acentos e sem espaços)
 const CATEGORIAS = [
@@ -61,9 +61,16 @@ const CATEGORIAS = [
   { pasta: "tecnologia", nome: "Tecnologia" },
   { pasta: "terror", nome: "Terror" },
   { pasta: "tutoriais", nome: "Tutoriais" },
+  { pasta: "tv", nome: "Tv" },
   { pasta: "viagem", nome: "Viagem" },
   { pasta: "vlogs", nome: "Vlogs" },
   { pasta: "exemplos", nome: "Exemplos MP4" },
+  { pasta: "tv", nome: "Tv" },
+
+
+
+
+
   { pasta: "adulto", nome: "Adulto (+18)" }
 ];
 
@@ -74,11 +81,22 @@ const CATEGORIAS = [
 //   (compartilhe como "Qualquer pessoa com o link")
 const VIDEOS = [
   // Cole o link do filme entre as aspas de link
-  { titulo: "O Grito", link: "", categorias: ["acao", "ficcao", "terror"] },
+
+
+
+
+
+  { titulo: "ISTV", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgY6K89Rag4d21yIpnLwm7W4VpRPrTORboj-KLz5e_T2aYcwustg_TKS9j-PKG-vh1k4nPDD9Y1ZoTPjG7BnQ5ktv6Wth_yw28jCH9tDEHVD4uhgtddukdnMqxd9moSW8tG1Ca8R3JFlFqvcP1TFLxJ-5yc8S6PfIFP7J7yYHa0oITYnDXiHLCMBTOFXw/s200/ISTV.webp", link: "https://video10.logicahost.com.br/redeistv/redeistv/main_stream.m3u8", categorias: ["tv", "filmes"] },
   { titulo: "Big Buck Bunny", link: "https://www.youtube.com/watch?v=aqz-KE-bpKQ", categorias: ["animacao", "infantil"] },
   { titulo: "Sintel", link: "https://www.youtube.com/watch?v=eRsGyueVLvQ", categorias: ["animacao", "ficcao"] },
   { titulo: "Tears of Steel", link: "https://www.youtube.com/watch?v=R6MlUcmOul8", categorias: ["ficcao"] },
   { titulo: "Elephants Dream", link: "https://www.youtube.com/watch?v=TLkA0RELQ1g", categorias: ["animacao", "ficcao"] },
   { titulo: "Coelho (arquivo MP4)", link: "https://www.w3schools.com/html/mov_bbb.mp4", categorias: ["exemplos", "infantil"] },
+
+
+
+
+
+
   { titulo: "Urso (arquivo MP4)", link: "https://www.w3schools.com/html/movie.mp4", categorias: ["exemplos"] }
 ];
