@@ -97,7 +97,9 @@ const VIDEOS = [
 
   { titulo: "TV CHANNEL NETWORK - Tv", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFzqhc8absonaeNnKouHEIwjE68xRPK82CD86X2mf95CycZoEbndgPBZiAj28Pgnhc0wMu7izfZ8JjxYUP8MrVWoDcoVMf-tCIeNaK38cIWlOsDFnBwDR5nse7mWZsFCtlQPbuF7YLr5RYkPP3Wh5sQxoQCoRWVUyAT32dHvs6NzDi9xEO7frVbVCbCIo/w200-h100/TV%20CHANNEL%20NETWORK.webp", link: "https://tvchannel.tvr.ovh/video28392/video28392/chunklist_w1441956170.m3u8", categorias: ["tv", "filmes"] },
 
-  { titulo: "NOME⚫", capa: "IMAGEM⚫", link: "https://www.w3schools.com/html/mov_bbb.mp4⚫", categorias: ["exemplos⚫", "infantil⚫"] },
+  { titulo: "Tolerancia.Zero", link: "https://drive.google.com/file/d/1IbPzGOoT4jNmJ4SJSC4-M3DolDZBGLnC/view?usp=sharing", categorias: ["filmes"] },
+
+  { titulo: "Sem título", capa: "https://m.media-amazon.com/images/I/81mNlSsJTVL._AC_UF1000,1000_QL80_.jpg", link: "https://api.raindrop.io/v2/raindrop/1981007199/file?type=video/mp4", categorias: ["filmes"] },
 
   { titulo: "NOME⚫", capa: "IMAGEM⚫", link: "https://www.w3schools.com/html/mov_bbb.mp4⚫", categorias: ["exemplos⚫", "infantil⚫"] },
 
