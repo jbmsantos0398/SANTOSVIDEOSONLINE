@@ -64,6 +64,7 @@ const CATEGORIAS = [
   { pasta: "tv", nome: "Tv" },
   { pasta: "viagem", nome: "Viagem" },
   { pasta: "vlogs", nome: "Vlogs" },
+  { pasta: "videos", nome: "Videos" },
   { pasta: "exemplos", nome: "Exemplos MP4" },
   { pasta: "tv", nome: "Tv" },
 
@@ -92,7 +93,9 @@ const VIDEOS = [
 
   { titulo: "TV SONATA", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPPGZG5AZpYH5fdiW8zJLZ3A2tVyZfguzX4HwLnJEoD12vR4U-Zvz8UyhqkFzOG-RE58d980mLn9d1Al4zzDUwb4CAEpor6v3uAtUusWkvKynl3AiaWxBLPpgrPyQDEiy50DwU9vSduSlfTbzRPF_BJIsh_n-9_kPcmv70IBiRA-NVJPRFfH2cauZzZMg/s200/TV%20SONATA.webp", link: "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8", categorias: ["tv", "filmes"] },
 
-  { titulo: "NOME", capa: "IMAGEM", link: "https://www.w3schools.com/html/mov_bbb.mp4", categorias: ["exemplos", "infantil"] },
+  { titulo: "CHAMEI JAIANE PARA UMA REVANCHE NA SINUCA | SERÁ QUE GANHO DESSA VEZ?", capa: "IMAGEM", link: "https://youtu.be/wiApFkQVmno", categorias: ["videos"] },
+
+  { titulo: "NOME⚫", capa: "IMAGEM⚫", link: "https://www.w3schools.com/html/mov_bbb.mp4⚫", categorias: ["exemplos⚫", "infantil⚫"] },
 
 
 
