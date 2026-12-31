@@ -88,15 +88,10 @@ const VIDEOS = [
 
   { titulo: "ISTV", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgY6K89Rag4d21yIpnLwm7W4VpRPrTORboj-KLz5e_T2aYcwustg_TKS9j-PKG-vh1k4nPDD9Y1ZoTPjG7BnQ5ktv6Wth_yw28jCH9tDEHVD4uhgtddukdnMqxd9moSW8tG1Ca8R3JFlFqvcP1TFLxJ-5yc8S6PfIFP7J7yYHa0oITYnDXiHLCMBTOFXw/s200/ISTV.webp", link: "https://video10.logicahost.com.br/redeistv/redeistv/main_stream.m3u8", categorias: ["tv", "filmes"] },
 
-  { titulo: "Filme", link: "https://api.raindrop.io/v2/raindrop/1981007199/file?type=video/mp4", categorias: ["Filme"] },
+  { titulo: "CARAVANA PLAY", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjv68xjWCnNLU5yVel0CHnB6HkBuACJ-69dY5VI_COJJQ9slZvWIDmvSAH-e4bVYSmPmnABoO1SIcg5kJGaC4D9kfM3ZXrVuEM_dN3-ifsBnYoeizsyLZwaaUsT9jOKHmjcT9BBta_p36veEuD1sJBGG4kK47N4_p4fiJ5Rp-wy4ewwo13pLU_yELfj9lk/s200/CARAVANA%20PLAY.webp", link: "https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8", categorias: ["tv", "filmes"] },
 
-  { titulo: "CARAVANA PLAY", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjv68xjWCnNLU5yVel0CHnB6HkBuACJ-69dY5VI_COJJQ9slZvWIDmvSAH-e4bVYSmPmnABoO1SIcg5kJGaC4D9kfM3ZXrVuEM_dN3-ifsBnYoeizsyLZwaaUsT9jOKHmjcT9BBta_p36veEuD1sJBGG4kK47N4_p4fiJ5Rp-wy4ewwo13pLU_yELfj9lk/s200/CARAVANA%20PLAY.webp", link: "https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8", categorias: ["Tv", "Filmes"] },
 
-  { titulo: "Tears of Steel", link: "https://www.youtube.com/watch?v=R6MlUcmOul8", categorias: ["ficcao"] },
-
-  { titulo: "Elephants Dream", link: "https://www.youtube.com/watch?v=TLkA0RELQ1g", categorias: ["animacao", "ficcao"] },
-
-  { titulo: "Coelho (arquivo MP4)", link: "https://www.w3schools.com/html/mov_bbb.mp4", categorias: ["exemplos", "infantil"] },
+  { titulo: "NOME", capa: "https://.../imagem.jpg", link: "https://www.w3schools.com/html/mov_bbb.mp4", categorias: ["exemplos", "infantil"] },
 
 
 
