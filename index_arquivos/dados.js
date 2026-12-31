@@ -95,8 +95,19 @@ const VIDEOS = [
 
   { titulo: "CHAMEI JAIANE PARA UMA REVANCHE NA SINUCA | SERÁ QUE GANHO DESSA VEZ?", capa: "IMAGEM", link: "https://youtu.be/wiApFkQVmno", categorias: ["videos"] },
 
+  { titulo: "TV CHANNEL NETWORK - Tv", capa: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFzqhc8absonaeNnKouHEIwjE68xRPK82CD86X2mf95CycZoEbndgPBZiAj28Pgnhc0wMu7izfZ8JjxYUP8MrVWoDcoVMf-tCIeNaK38cIWlOsDFnBwDR5nse7mWZsFCtlQPbuF7YLr5RYkPP3Wh5sQxoQCoRWVUyAT32dHvs6NzDi9xEO7frVbVCbCIo/w200-h100/TV%20CHANNEL%20NETWORK.webp", link: "https://tvchannel.tvr.ovh/video28392/video28392/chunklist_w1441956170.m3u8", categorias: ["tv", "filmes"] },
+
   { titulo: "NOME⚫", capa: "IMAGEM⚫", link: "https://www.w3schools.com/html/mov_bbb.mp4⚫", categorias: ["exemplos⚫", "infantil⚫"] },
 
+  { titulo: "NOME⚫", capa: "IMAGEM⚫", link: "https://www.w3schools.com/html/mov_bbb.mp4⚫", categorias: ["exemplos⚫", "infantil⚫"] },
+
+
+
+
+
+
+
+  { titulo: "NOME⚫", capa: "IMAGEM⚫", link: "https://www.w3schools.com/html/mov_bbb.mp4⚫", categorias: ["exemplos⚫", "infantil⚫"] },
 
 
 
